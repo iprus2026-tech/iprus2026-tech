@@ -1,33 +1,32 @@
-﻿# 👋 iprus2026-tech
+# 👋 iprus2026-tech
 
-Технический профиль для разработки и экспериментов с GitHub, VS Code, Ollama, AI-инструментами и проектами автоматизации.
+Technical profile focused on development and experimentation with GitHub, VS Code, Ollama, AI tools, and automation projects.
 
-## 🚀 Что здесь будет
+## 🚀 What you’ll find
 
-- Telegram-боты и сервисы автоматизации
-- BazarDrive / локальные сервисы для заказов и объявлений
-- эксперименты с AI-агентами и локальными моделями
-- Python, JavaScript, FastAPI, GitHub Actions
-- тестовые проекты для ИП и рабочих процессов
+- Telegram bots and automation services
+- BazarDrive – local ordering/announcement platform
+- Experiments with AI agents and locally‑hosted models
+- Python, JavaScript/TypeScript, FastAPI, GitHub Actions
+- Sample projects that illustrate workflows and integrations
 
-## 🛠️ Стек
+## 🛠️ Tech stack
 
 - Python
 - JavaScript / TypeScript
 - FastAPI
-- SQLite / PostgreSQL
+- SQLite • PostgreSQL
 - GitHub CLI
-- VS Code
-- Ollama
+- VS Code
+- Ollama (local LLMs)
 - Telegram Bot API
 
-## 📌 Сейчас
+## 📍 Current status
 
-Профиль настроен.  
-GitHub CLI подключён.  
-Первый репозиторий создан.  
-Ollama cloud-модель `gpt-oss:120b-cloud` проверена.
+- Profile is set up and linked to the GitHub CLI
+- First repository initialized
+- Ollama cloud model `gpt-oss:120b-cloud` validated
 
-## 🧭 Цель
+## 🎯 Goal
 
-Собирать практичные инструменты: от маленьких скриптов до полноценных сервисов для работы, такси, объявлений и автоматизации.
+Build practical tools ranging from small scripts to full‑featured services for personal workflows, transport, classifieds, and automation.
